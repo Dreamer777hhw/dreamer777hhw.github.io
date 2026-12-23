@@ -21,6 +21,14 @@ My research focuses on **GUI agents**, particularly how they perceive and unders
 
 <p class="section-note">* Equal contribution.</p>
 
+### [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://arxiv.org/abs/2612.26760)
+
+**Haowen Hu**, Liuxin Zhang, Hui Li, Pengzhou Cheng, Zhuosheng Zhang
+
+**arXiv preprint, 2026** · [arXiv](https://arxiv.org/abs/2612.26760) · [PDF](https://arxiv.org/pdf/2612.26760) · [Project Page](https://dreamer777hhw.github.io/DuplexGUI/) · [Code](https://github.com/Dreamer777hhw/DuplexGUI)
+
+DuplexGUI evaluates how agents respond to users, initiate communication when needed, and coordinate changing tasks while working across web, mobile, and desktop interfaces.
+
 ### [Faithful Mobile GUI Agents with Guided Advantage Estimator](https://arxiv.org/abs/2605.01208)
 
 **Haowen Hu**<sup>*</sup>, Pengzhou Cheng<sup>*</sup>, Zheng Wu, Lingzhong Dong, Gongshen Liu, Zhuosheng Zhang
