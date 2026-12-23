@@ -13,6 +13,7 @@ My research focuses on **GUI agents**, particularly how they perceive and unders
 
 <h1 id="news">🔥 News</h1>
 
+- **2026.12**: 🎉 We released [DuplexGUI](https://dreamer777hhw.github.io/DuplexGUI/), a benchmark for full-duplex GUI agents across web, mobile, and desktop environments.
 - **2026.07**: 🎉 [Faithful Mobile GUI Agents](https://arxiv.org/abs/2605.01208) is accepted at [ICML 2026](https://icml.cc/Conferences/2026)!
 - **2025.11**: 🎉 [AgentGhost](https://aclanthology.org/2025.findings-emnlp.411/) is accepted at [EMNLP 2025](https://2025.emnlp.org/) (Findings)!
 
