@@ -9,7 +9,7 @@ author_profile: true
 
 I am a first-year master's student in **Cyberspace Security** at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/), advised by **Prof. Zhuosheng Zhang**.
 
-My research focuses on **GUI agents**, particularly how they perceive and understand interfaces and make decisions. I am interested in bringing perception, spatial reasoning, long-horizon action, feedback-driven correction, and learning together within a model. Recently, I have been working on **data generation and verifiable environments** for GUI agents.
+My research focuses on **GUI agents**, particularly how they perceive and understand interfaces and make decisions. I am interested in bringing perception, spatial reasoning, long-horizon action, feedback-driven correction, and learning together within a model. My recent work focuses on how GUI agents can organize and use **long-term memory**, and how they can proactively decide when to retrieve relevant memories during a task.
 
 <h1 id="news">🔥 News</h1>
 
