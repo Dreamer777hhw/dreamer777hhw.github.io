@@ -174,7 +174,8 @@
   cursor: default;
 
   @include breakpoint($large) {
-    display: block;
+    // Override the legacy resize script hiding links at the desktop breakpoint.
+    display: block !important;
     position: relative;
     margin: 0;
     padding: 0;
